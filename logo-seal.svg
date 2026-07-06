@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Mumin Distributors monogram seal">
+  <defs>
+    <path id="seal-top" d="M 26,100 A 74,74 0 0 1 174,100" fill="none"/>
+    <path id="seal-bottom" d="M 30,104 A 70,70 0 0 0 170,104" fill="none"/>
+  </defs>
+
+  <circle cx="100" cy="100" r="98" fill="#f7f2e9" stroke="#c9a24b" stroke-width="1.8"/>
+  <circle cx="100" cy="100" r="91" fill="none" stroke="#c9a24b" stroke-opacity="0.55" stroke-width="0.9"/>
+  <circle cx="100" cy="100" r="58" fill="none" stroke="#c9a24b" stroke-opacity="0.5" stroke-width="0.9"/>
+
+  <text x="100" y="122" font-family="'Fraunces', Georgia, 'Times New Roman', serif" font-size="76" font-weight="500" fill="#b4532e" text-anchor="middle">M</text>
+
+  <g fill="#b4532e" font-family="Georgia, 'Times New Roman', serif" letter-spacing="4">
+    <text font-size="12.5"><textPath href="#seal-top" startOffset="50%" text-anchor="middle">MUMIN DISTRIBUTORS</textPath></text>
+    <text font-size="10" letter-spacing="3.4"><textPath href="#seal-bottom" startOffset="50%" text-anchor="middle">MARYLAND · EST. 2024</textPath></text>
+  </g>
+
+  <g fill="#c9a24b">
+    <rect x="22.6" y="96.6" width="4" height="4" transform="rotate(45 24.6 98.6)"/>
+    <rect x="173.4" y="96.6" width="4" height="4" transform="rotate(45 175.4 98.6)"/>
+  </g>
+</svg>
